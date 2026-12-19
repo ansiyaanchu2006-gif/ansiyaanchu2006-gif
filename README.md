@@ -1,16 +1,32 @@
-## Hi there 👋
+👋 Hi, I'm Ansiya M.M.
 
-<!--
-**ansiyaanchu2006-gif/ansiyaanchu2006-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | BCA Graduate
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 About Me
+
+- Currently pursuing Master of Computer Applications (MCA).
+- Interested in Artificial Intelligence and Machine Learning.
+- Learning programming and developing technical skills.
+- Passionate about exploring new technologies.
+
+💻 Technical Skills
+
+- C Programming
+- Java
+- HTML
+- CSS
+- JavaScript
+- SQL
+
+🚀 Projects
+
+- AI Powered Online Job Recommendation System
+- Library Management System
+
+🎯 Goals
+
+To become a skilled software developer and continuously improve my technical knowledge.
+
+✨ Learning | Building | Growing
